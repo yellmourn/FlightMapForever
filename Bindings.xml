@@ -1,0 +1,5 @@
+<Bindings>
+  <Binding name="FLIGHTMAP" header="FLIGHTMAP" category="ADDONS">
+    FlightMapForever_ToggleRouteMap()
+  </Binding>
+</Bindings>

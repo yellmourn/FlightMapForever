@@ -1,0 +1,39 @@
+## Interface: 16001
+## Title: FlightMap: Forever
+## Notes: Provides and records all information you need about flight paths and times. Originally by dhask, continued by Moncai (2010-2016).
+## Notes-deDE: Zeigt und speichert alle Informationen zu Flugrouten und Flugzeiten.
+## Author: dhask (original), Moncai (2010-2016), Yellmourn (WoW: Forever)
+## Version: 1.60.1
+## Category: Smart Addons
+## X-Category: Smart Addons
+## IconTexture: Interface\AddOns\FlightMap\Icon
+## AddonCompartmentFunc: FlightMapForever_OnAddonCompartmentClick
+## SavedVariables: FlightMapForeverDB
+## X-Credits: dhask of Uther (original author); Moncai (maintainer 2010-2016); Thorarin, Simon, Krwaz, Brad Morgan, Urbin, blankstare2, stevenlamberson and the translators
+## X-Localizations: enUS, deDE, frFR, esES, esMX, itIT, ruRU, zhTW, zhCN, koKR
+## X-Website: https://www.curseforge.com/wow/addons/flightmap-forever
+
+Libs\LibStub\LibStub.lua
+Libs\CallbackHandler-1.0\CallbackHandler-1.0.lua
+Libs\LibDataBroker-1.1\LibDataBroker-1.1.lua
+Libs\LibDBIcon-1.0\LibDBIcon-1.0.lua
+
+Locales\enUS.lua
+Locales\deDE.lua
+Locales\esES.lua
+Locales\esMX.lua
+Locales\frFR.lua
+Locales\itIT.lua
+Locales\koKR.lua
+Locales\ruRU.lua
+Locales\zhCN.lua
+Locales\zhTW.lua
+
+Core.lua
+Data\WowheadFlightMasters.lua
+Reference.lua
+MapOverlay.lua
+Taxi.lua
+Timer.lua
+Broker.lua
+Options.lua
